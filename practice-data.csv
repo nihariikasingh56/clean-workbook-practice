@@ -1,0 +1,14 @@
+Order_ID,Order_Date,Region,Product_Category,Units_Sold,Unit_Price,Discount_Pct,Revenue,Shipping_Cost,Status
+ORD-1001,2026-01-05,North,Laptops,5,"$1,200.00",10%,"$5,400.00",$45.50,Completed
+ORD-1002,01/12/2026,south,Monitors,"3 ",350.5,5%,998.93,20,Completed
+ORD-1003,Jan 18 2026,EAST,Keyboards,12,$75.00,0,$900.00,$15.00,Completed
+ORD-1004,2026/01/22,West,Laptops,2,1150,15%,1955.00,30.00,Pending
+ORD-1005,2026-01-25,North,Monitors,N/A,$340.00,0%,0.00,$0.00,Cancelled
+ORD-1006,02-02-2026,South,Accessories,25,$25.50,10%,573.75,12.5,Completed
+ORD-1007,Feb 10 2026,East,Laptops,4,"$1,250.00",5%,"$4,750.00",$40.00,Completed
+ORD-1008,2026.02.14,west,Keyboards,8,80.00,0%,640.00,10,Completed
+ORD-1009,2026-02-19,North,Accessories,15,$30.00,20%,360.00,$14.00,Completed
+ORD-1010,03/01/2026,South,Monitors,6,$360.00,10%,"$1,944.00",25.00,Pending
+ORD-1011,Mar 08 2026,East,Laptops,3,1200.00,0%,3600.00,35.00,Completed
+ORD-1012,2026-03-15,West,Accessories,30,$22.00,5%,627.00,$18.00,Completed
+ORD-1003,Jan 18 2026,EAST,Keyboards,12,$75.00,0,$900.00,$15.00,Completed
